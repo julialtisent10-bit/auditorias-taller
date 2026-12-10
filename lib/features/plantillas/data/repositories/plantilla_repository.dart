@@ -18,7 +18,7 @@ class PlantillaRepository {
 
   final FirebaseFirestore _db;
 
-  static const assetPorDefecto = 'assets/plantillas/plantilla_postventa_v1.json';
+  static const assetPorDefecto = 'assets/plantillas/plantilla_postventa_v2.json';
 
   Plantilla? _cache;
 

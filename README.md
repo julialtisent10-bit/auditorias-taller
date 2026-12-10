@@ -107,7 +107,7 @@ sentido. La cámara está para cuando la evidencia aporte.
 
 **Niveles:** A ≥ 90 · B ≥ 80 · C ≥ 65 · D < 65.
 
-El cuestionario vive en `assets/plantillas/plantilla_postventa_v1.json`, y una
+El cuestionario vive en `assets/plantillas/plantilla_postventa_v2.json`, y una
 vez subido a Firestore se edita desde la propia aplicación sin recompilar.
 
 ## 6. Dónde vive cada cosa
